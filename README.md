@@ -20,9 +20,12 @@ The application allows users to add, update, delete, and search for products whi
 - Bootstrap 5
 
 # How to Run
-1- Download or clone the repository
+ 1- Download or clone the repository
 
-2- Open **[index.html](index.html)** in your browser
+ 2- Open the live demo from the link below
+ 
+ https://mayaremadd.github.io/Product_Management_System/
+
 
 # What I Learned
 - DOM Manipulation
